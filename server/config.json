@@ -1,0 +1,18 @@
+{
+  "server": {
+    "addr": "tcp://:2416",
+    "multicore": true,
+    "batch": 10,
+    "queueSize": 1000
+  },
+  "storage": {
+    "mongodb": {
+      "uri": "mongodb://stackrythm_writer:YourPassword@localhost:27017",
+      "database": "stackrythm",
+      "appName": "stackrythm-server",
+      "maxPoolSize": 100,
+      "connectTimeoutSeconds": 10,
+      "operationTimeoutSeconds": 5
+    }
+  }
+}
